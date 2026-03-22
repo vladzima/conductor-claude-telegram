@@ -1,6 +1,6 @@
 # conductor-claude-telegram
 
-Auto-start Telegram-connected [Claude Code](https://docs.anthropic.com/en/docs/claude-code) sessions in [Conductor](https://conductor.app) workspaces — each workspace gets its own Telegram topic.
+Auto-start Telegram-connected [Claude Code](https://docs.anthropic.com/en/docs/claude-code) sessions in [Conductor](https://conductor.build) workspaces — each workspace gets its own Telegram topic.
 
 Control Claude Code remotely via Telegram from your phone. Every workspace creates a dedicated topic in your bot's group chat, so multiple sessions run simultaneously without conflicts.
 
@@ -8,7 +8,7 @@ Uses [claude-telegram-enhanced](https://github.com/vladzima/claude-telegram-enha
 
 ## Prerequisites
 
-- [Conductor](https://conductor.app) installed
+- [Conductor](https://conductor.build) installed
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) installed
 - A Telegram bot set up in a group chat with topics enabled
 
