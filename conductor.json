@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "run": "./setup.sh",
+    "archive": "./archive.sh"
+  }
+}
